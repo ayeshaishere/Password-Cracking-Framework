@@ -1,20 +1,106 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# 🔐 Password Cracking Framework – Educational Simulation
 
-# Run and deploy your AI Studio app
+This project is a **web-based Password Cracking Framework** designed purely for **educational and demonstration purposes**.  
+It simulates three major password‑cracking techniques:
 
-This contains everything you need to run your app locally.
+- **Brute-Force Attack**
+- **Dictionary Attack**
+- **Rainbow Table Attack**
 
-View your app in AI Studio: https://ai.studio/apps/drive/15yaaWJlNd4XTuJww6Rrl08jAE0neS9Lr
+---
 
-## Run Locally
+## 🚀 Features
 
-**Prerequisites:**  Node.js
+### ✔ Brute-Force Attack  
+- Tries all possible combinations (a–z, 0–9, length ≤ 4)  
+- Real-time attempt updates  
+- Shows attempts, speed & time taken  
+
+### ✔ Dictionary Attack  
+- Uses a curated dictionary of 1000 common passwords  
+- Includes transformed variants (123, !, 2024, capitalization)  
+- Crack time is extremely fast for weak passwords  
+
+### ✔ Rainbow Table Attack  
+- Uses a **precomputed hash → password** lookup table  
+- Cracks passwords instantly if the hash exists  
+- Demonstrates why **salting** is necessary  
+
+---
+
+## 🎯 Project Purpose
+
+- Educate students about password vulnerabilities  
+- Demonstrate why strong passwords are necessary  
+- Visualize and compare speed of different attack vectors  
+- Show the importance of salting & hashing  
+
+---
+
+## 🛠 Tech Stack
+
+- **React + TypeScript**
+- **Vite**
+- **Tailwind CSS**
+- **JavaScript hashing (simpleHash – educational)**
+- Client-side only (no backend)
+
+---
+
+## 📌 How It Works
+
+### 1️⃣ User selects attack type  
+### 2️⃣ Enters target password  
+### 3️⃣ Starts the simulation  
+### 4️⃣ UI displays:
+- Status  
+- Attempts  
+- Current guessed password  
+- Time taken  
+- Final result  
 
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+
+## 🖥 System Requirements
+
+### Hardware  
+- Any device that runs a modern browser
+
+### Software  
+- Node.js + npm  
+- Browser: Chrome/Firefox/Edge/Safari  
+
+---
+
+## 📂 Project Structure (Simple)
+
+```
+
+src/
+│ App.tsx
+│ passwordService.ts
+│
+├─ attacks/
+│  ├─ BruteForceAttack.tsx
+│  ├─ DictionaryAttack.tsx
+│  └─ RainbowTableAttack.tsx
+
+```
+
+---
+
+## 📘 Key Learning Outcomes
+
+- Weak passwords = easy to crack  
+- Dictionary and rainbow attacks are extremely fast  
+- Brute-force becomes slow exponentially  
+- Salting defeats rainbow table attacks  
+- Secure hashing (bcrypt, Argon2) is critical  
+
+---
+
+## ⚠ Disclaimer
+
+This project is **strictly for educational use**.  
+Do **NOT** use it for unauthorized password cracking or illegal activity.
+
