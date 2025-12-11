@@ -1,0 +1,5 @@
+{
+  "name": "Password Cracking Framework",
+  "description": "A web-based UI simulation of common password cracking techniques including brute-force, dictionary, and rainbow table attacks. This is for educational purposes only.",
+  "requestFramePermissions": []
+}
